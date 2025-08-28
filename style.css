@@ -1,0 +1,405 @@
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Lobster&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    background-color: rgb(90, 168, 93);
+    height: 70px;
+    display: flex; 
+    font-family: "Roboto", serif;
+}
+.logo-image img{
+    width: 90px;
+    height: 90px;
+    cursor: pointer;
+    margin: -6px 20px;
+}
+.map img{
+  width: 20px;
+  height: 20px;
+  margin: 32px 0px;
+  cursor: pointer;
+}
+.deliver{
+    margin: 20px 4px;
+    font-size: 12px;
+    color: white;
+}
+.pakistan{
+    margin: 36px -55px;
+    font-size: 16px;
+    color: white;
+}
+.search{
+    width: 40rem;
+    height: 42px;
+    margin: 13px 100px;
+    font-size: 20px;
+    padding-left: 10px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+}
+.search-icon img{
+    width: 22px;
+    height: 22px;
+    margin: 23px -135px;
+    cursor: pointer;
+}
+.england-flag img{
+    width: 20px;
+    height: 20px;
+    margin: 38px -80px;
+    cursor: pointer;
+}
+.en p{
+    color: white;
+    margin: 38px -52px;
+    font-size: 17px; 
+    cursor: pointer;
+}
+.hello{
+    margin: 23px 0px;
+    font-size: 13px;
+    color: white;
+       cursor: pointer;
+}
+.account{
+    margin: 39px -75px;
+    color: white;
+    font-size: 16px;
+       cursor: pointer;
+}
+.return{
+    margin: 23px 110px;
+    font-size: 12px;
+    color: white;
+       cursor: pointer;
+}
+.order{
+    margin: 39px -167px;
+    color: white;
+    font-size: 15px;
+       cursor: pointer;
+}
+.cart-image img{
+    width: 50px;
+    height: 50px;
+    position: relative;
+    left: 200px;
+    top: 16px;
+       cursor: pointer;
+}
+.cart{
+    position: relative;
+    left: 200px;
+    top: 40px;
+    color: white;
+    font-size: 20px;
+}
+.navbar2{
+    height: 40px;
+    background-color: rgb(23, 92, 46);
+    display: flex;
+}
+.navbar2 .ham img{
+    cursor: pointer;
+}
+.navbar2 .all{
+    cursor: pointer;
+}
+.navbar2 ul li{
+    cursor: pointer;
+}
+.ham img{
+    width: 19px;
+    height: 19px;
+    margin: 9px 20px;
+}
+.list-items ul{
+    display: flex;
+}
+.all p{
+    color: white;
+    margin: 10px -13px;
+}
+.list-items ul li{
+    list-style: none;
+    text-decoration: none;
+    margin: 10px 20px;
+    color: white;
+    font-family: "Roboto", serif;
+}
+.main-image {
+    position: relative;
+    display: inline-block;
+}
+.main-image img{
+    width: 100vw;
+    height: 30vh;
+    /* object-fit: cover; */
+    background-size: cover;
+    display: block;
+    height: 50vh;
+}
+.main-image::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 50%, rgba(255, 255, 255, 1) 100%);
+}
+.first-line{
+    display: flex;
+}
+.box{
+    margin: 0px 12px;
+    width: 320px;
+    height: 420px;
+    background-color: white;
+    box-shadow: 0px 5px 8px rgb(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+.box:hover{
+    animation: move .4s forwards;
+}
+@keyframes move {
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+           transform: translateY(-20px);
+    }
+}
+.box h2{
+    margin: 20px 20px;
+}
+.first{
+    display: flex;
+}
+.second{
+    display: flex;
+    margin-top: 14px;
+}
+.box img{
+    width: 115px;
+    height: 115px;
+    object-fit: cover;
+    margin: 6px 20px;
+}
+.cooker img{
+    width: 250px;
+    height: 150px;
+}
+.fourth-box img{
+    width: 60px;
+    height: 60px;
+    margin: 40px 20px;
+}
+.price{
+    flex-direction: column;
+}
+.price p{
+    margin: 0px 20px;
+    font-size: 14px;
+}
+.coffee, .pots, .kettels{
+     position: relative;
+     top: -30px;
+}
+/* second line */
+.second-line{
+    margin: 53px 0;
+    display: flex;
+    cursor: pointer;
+}
+
+.gaming img{
+    width: 280px;
+    height: 300px;
+}
+.toys img{
+    width: 250px;
+    height: 300px;
+}
+.game-thing{
+  margin-left: 22px;
+}
+.toy-thing{
+  margin-left: 22px;
+}
+/* third line */
+.third-line{
+    left: 20px;
+}
+.rectangle{
+    width: 82rem;
+    height: 290px;
+    /* border: 2px solid red; */
+    box-shadow: 0px 5px 8px rgb(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+.rectangle:hover{
+     animation: move .4s forwards;
+}
+.rectangle h2{
+    margin: 18px 23px;
+}
+.images{
+    display: flex;
+}
+.images img{
+    margin-left: 23px;
+}
+.pad{
+  width: 300px;
+  height: 200px;
+}
+.phonepad{
+    width: 340px;
+    height: 200px;
+}
+
+
+/* fourth line */
+
+
+.fourth-line{
+    margin: 94px 0;
+    display: flex;
+}
+.footer{
+    background-color: black;
+    color: white;
+    height: 350px;
+    display: flex;
+    margin-top: 50px;
+}
+.know, .money, .payment, .help{
+    margin:  45px 75px;
+}
+.know ul {
+    list-style: none;
+    margin-top: 30px;
+}
+.know ul li{
+    margin: 18px 0;
+    cursor: pointer;
+}
+.payment ul {
+    list-style: none;
+     margin-top: 30px;
+}
+.payment ul li{
+    margin: 18px 0;
+    cursor: pointer;
+}
+.money ul {
+    list-style: none;
+     margin-top: 30px;
+}
+.money ul li{
+     margin: 18px 0;
+    cursor: pointer;
+}
+.help ul {
+    list-style: none;
+     margin-top: 30px;
+}
+.help ul li{
+    margin: 18px 0;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 1200px) {
+    .search {
+        width: 30rem;
+        margin: 13px 60px;
+    }
+    .navbar, .navbar2 {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+        height: auto;
+    }
+
+    .logo-image img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .search {
+        width: 20rem;
+        margin: 10px 0;
+    }
+
+    .box {
+        width: 280px;
+        height: 380px;
+        margin: 10px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 576px) {
+    .logo-image img {
+        width: 60px;
+        height: 60px;
+        margin: 0 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .search {
+        width: 15rem;
+        margin: 10px 0;
+    }
+
+    .main-image img {
+        height: 50vh;
+    }
+
+    .box {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .first-line, .second-line, .third-line, .fourth-line {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .know, .money, .payment, .help {
+        margin: 20px 0;
+    }
+}
